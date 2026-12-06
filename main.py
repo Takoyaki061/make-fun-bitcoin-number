@@ -9,9 +9,9 @@ Stdlib only, no network, deterministic.
 import os
 
 CALL = (
-    "Bitcoin $46,100 at 00:00 UTC on 8 December 2026: short-covering after "
+    "Bitcoin $48,000 at 00:00 UTC on 8 December 2026: short-covering after "
     "the $40,833 flush retraces 38% of the $18,900 crash, stalling at the "
-    "$46,000 breakdown shelf."
+    "38% Fibonacci shelf."
 )
 
 

@@ -6,7 +6,7 @@
 
 One Bitcoin price call for 00:00 UTC on 8 December 2026: a definite price plus one sentence of reasoning. A pure-stdlib Python program writes the call to `/output/entry.txt`. No dependencies, no network, deterministic.
 
-The call: Bitcoin $46,100 at 00:00 UTC on 8 December 2026 — short-covering after the $40,833 flush (5 Dec, down from ~$59,700) retraces 38% of the $18,900 crash, stalling at the $46,000 breakdown shelf.
+The call: Bitcoin $48,000 at 00:00 UTC on 8 December 2026 — short-covering after the $40,833 flush (5 Dec, down from ~$59,700) retraces 38% of the $18,900 crash, stalling at the 38% Fibonacci shelf.
 
 ## Run it
 
